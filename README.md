@@ -1,57 +1,44 @@
-# Mohd Kaif, portfolio
+# Hi, I'm Mohd Kaif 👋
 
-A one-page portfolio where a pen signs the page and its line runs through every section.
-Built with Next.js, TypeScript, Tailwind CSS and GSAP ScrollTrigger. The page is fully static: no server code, no database, no accounts and no environment variables.
+I'm a full-stack developer and final-year Computer Engineering student in Pune, India, graduating in 2027.
+I build software that sees, and agents that know when to stop.
 
-## Run it
+**[See my portfolio →](https://the-mohd-kaif-portfolio.vercel.app/)**
 
-You need Node.js 20.9 or newer.
+I'm open to work, both internships and jobs.
 
-    npm ci           # install the exact package versions
-    npm run dev      # http://localhost:3000
+## What I've built
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Runs the site while you edit |
-| `npm run lint` | Checks the code with Oxlint |
-| `npm run typecheck` | Checks the types |
-| `npm run build` | Makes the production build, as Vercel does |
-| `npm run start` | Shows the production build |
-| `npm run check` | Lint, types and build in one go. Run it before you publish |
+| Project                                                      | What it does                                                                                                                        |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [Recoup](https://github.com/themohdkaif/Recoup)              | Finds money a business is losing to failed payments and wins back what it can. AI finds the cause, plain rules decide what happens. |
+| [PalmPay](https://github.com/themohdkaif/Palmpay)            | A prototype for paying in a shop with your palm. No card, no PIN, no phone.                                                         |
+| [The Ledger](https://the-ledger-omega-nine.vercel.app)       | Turns a freelancer's hours into a correct GST invoice and tracks what has been paid.                                                |
+| Gesture Translator                                           | Reads Indian Sign Language hand signs through a webcam and speaks them aloud.                                                       |
+| [FloraVision](https://github.com/themohdkaif/FloraVision)    | Turns a photo of a plant into a health check and a care plan.                                                                       |
+| [WanderTrips](https://github.com/themohdkaif/Travel-Planner) | Plans every day of a trip from your dates, budget and travel style.                                                                 |
 
-## Change things
+## Where I've worked
 
-| What | Where |
-| --- | --- |
-| Every word and link | `src/content/site.ts` |
-| Drawings (project pictures, figure, pens, seal) | `art/*.svg` |
-| The path of the ink line in each section | `src/content/lines.json` |
-| Colours, sizes and layout | `src/app/globals.css` |
-| Reveals and project pictures acting out | `src/components/Motion.tsx` |
-| The Recoup, PalmPay and Ledger demos | `src/components/Demos.tsx`, with their rules and sums in `src/content/demos.ts` |
-| The pen's ring, underlines and tick | `src/components/Mark.tsx` |
-| Signing the card, the seal and the saved picture | `src/components/SignPad.tsx`, `src/lib/keepsake.ts` |
-| The opening "hello" | `src/components/Intro.tsx` |
-| Light that follows the mouse, swinging tags, button and picture response | `src/components/Feel.tsx` |
-| Security headers | `next.config.ts` |
-| The nib pointer | `public/nib*.png`, `src/app/globals.css` |
-| Résumé (web copy, no phone number) | `public/Mohd_Kaif_Resume.pdf` |
-| How the picture of you holds the screen on phones and tablets | `src/lib/still.ts` |
-| How the My rules cards appear, and how fast | `src/lib/enter.ts` |
-| The folder of three more projects and their full pages | `src/components/Folder.tsx`, `src/app/folder.css`, `art/icon-*.svg` |
-| Glossy, matte, cloth and satin finishes | `src/app/finish.css`, `public/matte.webp`, `public/cloth.webp`, `public/satin.webp` |
-| Colours, gold foil, paper grain and shadows | `src/app/globals.css` |
-| The pen and the ink line | `src/lib/ink.ts` |
+- **One Acre Farms**, Web Development Intern
+- **Web Stack Academy**, Software Development Intern
+- **Computer Society of India**, Technical Associate
 
-## Good to know
+## A few wins
 
-- **Motion**: visitors who turn on "reduce motion" get the finished page straight away, with no animation.
-- **Phones**: shorter travel, a lighter ink line and a picture that holds the screen once while it draws.
-- **Security headers** are set in `next.config.ts`. The page may only load its own files, so a new outside service (analytics, a video, a form) has to be allowed there first.
-- **Linting** uses Oxlint, because ESLint's TypeScript rules do not support TypeScript 7 yet.
+Top 4 at the CTAI Foundation Hackathon, 6th of 200+ at an Inter-College Hackathon, Top 10 at the Tesco InnovAItion Jam, and 300+ LeetCode problems solved.
 
-## Deploy on Vercel
+## Run this site
 
-1. Put this folder in a GitHub repository.
-2. In Vercel: Add New, Project, then import it. Leave every setting as it is.
-3. Deploy. Each push to `main` then updates the site.
+Built with Next.js, TypeScript, Tailwind CSS and GSAP. You need Node.js 20.9 or newer.
+
+```bash
+npm ci
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Say hello
+
+[Email](mailto:Kaifahmadmohd@gmail.com) · [LinkedIn](https://www.linkedin.com/in/the-mohd-kaif) · [GitHub](https://github.com/themohdkaif)
