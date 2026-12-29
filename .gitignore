@@ -1,0 +1,22 @@
+# packages and build output
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets
+.env*
+!.env.example
+
+# hosting
+.vercel
+
+# release ZIP
+docs/*.zip
+
+# computer and editor files
+.DS_Store
+*.log
+.idea
+.vscode

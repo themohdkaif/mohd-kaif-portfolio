@@ -1,0 +1,19 @@
+# This is a Node.js project, not a Python one.
+# There is nothing to install with pip: every package and its exact version
+# is in package.json and package-lock.json. This file only lists what you need.
+#
+# PREREQUISITES
+#   Node.js 20.9 or newer    https://nodejs.org  (check: node -v)
+#   npm                      comes with Node.js  (check: npm -v)
+#   Git                      https://git-scm.com (only to upload the project)
+#   Internet connection      for installing, and for the build to fetch Google Fonts
+#
+# SETUP
+#   1. npm ci            installs the exact package versions
+#   2. npm run dev       opens the site at http://localhost:3000
+#
+# BEFORE YOU PUBLISH
+#   3. npm run check     lint, type check and production build
+#   4. npm run start     shows the production build at http://localhost:3000
+#
+# No environment variables or API keys are needed.

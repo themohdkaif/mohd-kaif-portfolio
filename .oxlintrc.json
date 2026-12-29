@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "nextjs", "jsx-a11y", "import", "unicorn", "oxc"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    // role="group" and role="region" are right here: a fieldset would bring its own box and change the design
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // a page that scrolls inside a dialog must be reachable by keyboard
+    "jsx-a11y/no-noninteractive-tabindex": ["error", { "roles": ["region"], "tags": [] }]
+  },
+  "ignorePatterns": [".next", "next-env.d.ts"]
+}
